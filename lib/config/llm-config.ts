@@ -34,11 +34,11 @@ export const llmProviders: LLMProvider[] = [
     id: 'anthropic',
     name: 'Anthropic',
     envKey: 'ANTHROPIC_API_KEY',
-    defaultModel: 'claude-sonnet-4-5-20250929',
+    defaultModel: 'claude-sonnet-5-5',
     models: [
       {
-        id: 'claude-sonnet-4-5-20250929',
-        name: 'Claude Sonnet 4.5',
+        id: 'claude-sonnet-5-5',
+        name: 'Claude Sonnet 5.5',
         provider: 'anthropic',
         contextWindow: 200000,
         inputCostPer1M: 3.00,
